@@ -1,0 +1,60 @@
+export const config = {
+  brand: {
+    name: 'Tethered Apparel',
+    wordmark: 'tethered.',
+    tagline: 'faith-rooted apparel',
+    description: 'Faith-rooted apparel. Earthy tones. 14oz heavy fleece. A portion of every hoodie supports YoungLife camp scholarships.',
+    domain: 'tetheredapparel.com',
+    instagram: 'https://instagram.com/tetheredapparel',
+    instagramHandle: '@tetheredapparel',
+    email: 'hello@tetheredapparel.com',
+    launchSeason: 'Summer 2025',
+    builtBy: 'ARC Innovative',
+    builtByUrl: 'https://arcinnovative.systems',
+  },
+  tally: {
+    formId: 'KYP0KM',
+    embedSrc: 'https://tally.so/embed/KYP0KM?alignLeft=0&hideTitle=1&transparentBackground=1&dynamicHeight=1',
+  },
+  verse: {
+    text: '"Whether you eat or drink, or whatever you do, do it all for the glory of God."',
+    ref: '1 Corinthians 10:31',
+  },
+  hoodies: [
+    {
+      name: 'Run to Jesus',
+      sub: "He'll Never Let You Go",
+      colorway: 'Cream hoodie · Fern print',
+      bg: 'bg-cream',
+      text: 'text-fern',
+    },
+    {
+      name: 'He First Loved Us',
+      sub: '1 John 4:19',
+      colorway: 'Mocha hoodie · Honey print',
+      bg: 'bg-mocha',
+      text: 'text-honey',
+    },
+    {
+      name: 'Do Not Dwell',
+      sub: 'Isaiah 43:18',
+      colorway: 'Fern hoodie · Cream print',
+      bg: 'bg-fern',
+      text: 'text-cream',
+    },
+    {
+      name: 'Tethered to Truth',
+      sub: 'John 14:6',
+      colorway: 'Sand hoodie · Mocha print',
+      bg: 'bg-sand',
+      text: 'text-mocha',
+    },
+  ],
+  pills: [
+    '14oz heavy fleece',
+    'heat press designs',
+    'earthy tones',
+    'yl camp give-back',
+    'embroidery coming soon',
+  ],
+}

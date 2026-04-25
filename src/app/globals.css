@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mocha: #5C3D2E;
+  --mocha-dark: #3B2214;
+  --fern: #768E78;
+  --sage: #A4B89A;
+  --honey: #FCC88A;
+  --peach: #FCAC83;
+  --cream: #F5EFE0;
+  --sand: #E8D8B8;
+  --stone: #726B64;
+}
+
+html { scroll-behavior: smooth; }
+
+body { overflow-x: hidden; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes drift1 {
+  from { transform: translate(0, 0); }
+  to   { transform: translate(40px, 30px); }
+}
+
+@keyframes drift2 {
+  from { transform: translate(0, 0); }
+  to   { transform: translate(-30px, -40px); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(100vw); }
+  to   { transform: translateX(-100%); }
+}
+
+.animate-fade-up { animation: fadeUp 0.8s ease forwards; }
+.animate-fade-up-1 { animation: fadeUp 0.8s ease forwards 0.1s; opacity: 0; }
+.animate-fade-up-2 { animation: fadeUp 0.8s ease forwards 0.2s; opacity: 0; }
+.animate-fade-up-3 { animation: fadeUp 0.8s ease forwards 0.35s; opacity: 0; }
+.animate-fade-up-4 { animation: fadeUp 0.8s ease forwards 0.5s; opacity: 0; }
+.animate-fade-up-5 { animation: fadeUp 0.8s ease forwards 0.65s; opacity: 0; }
+.animate-fade-up-6 { animation: fadeUp 0.8s ease forwards 0.8s; opacity: 0; }
+.animate-fade-up-7 { animation: fadeUp 0.8s ease forwards 0.95s; opacity: 0; }
+
+.blob-1 { animation: drift1 18s ease-in-out infinite alternate; }
+.blob-2 { animation: drift2 22s ease-in-out infinite alternate; }
+.blob-3 { animation: drift1 15s ease-in-out infinite alternate-reverse; }
+
+.marquee { animation: marquee 22s linear infinite; }
+
+.font-fredoka { font-family: 'Fredoka One', cursive; }
+.font-nunito  { font-family: 'Nunito', sans-serif; }
